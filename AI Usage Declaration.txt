@@ -1,0 +1,25 @@
+AI Usage Declaration
+
+During the development of this project, an AI assistant was used to clarify OOP concepts (encapsulation, setter validation, and array shifting) and to assist with structuring the program entry point `public static void main(String[] args)` as well as the helper assertion method `check` in `RentalCarTest.java`.
+
+Examples of AI-assisted code structures:
+
+1. Program entry point (`main.java`):
+public static void main(String[] args) {
+    RentalAgency agency = new RentalAgency(3);
+    RentalCar car1 = new RentalCar("Lexus", "Rx350", 2007, 4500000.0);
+    ...
+}
+
+2. Helper test assertion method (`RentalCarTest.java`):
+private static void check(String name, boolean condition) {
+    if (condition) {
+        System.out.println("[PASS] " + name);
+        passed++;
+    } else {
+        System.out.println("[FAIL] " + name);
+        failed++;
+    }
+}
+
+All domain classes (`RentalCar`, `RentalAgency`), validation rules, test scenarios, compilation, and final verification were implemented and tested independently by the student.
